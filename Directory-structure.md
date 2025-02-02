@@ -68,36 +68,36 @@ This project has only recently started, and while we have come up with a prelimi
         - party.tscn
         - trainer_card.tscn
 
-### The `src` directory
+### `src`
 
 The `src` directory should contain all the GDScripts used in various nodes or to define Resource. Its structure is not yet established.
 
-### The `assets` directory
+### `assets`
 
 The `assets` directory should contain all game assets (graphics, audio, fonts, data files, scenes, shaders). Those assets are organised by how they are to the game and then their category. 
 
-#### The `assets/audio` directory
+#### `assets/audio`
 
 Directory containing all audio files that are supposed to be played through some sort of speaker. It currently holds `se` (sound effect) and `bgm` (background music).
 
 For simplicity, music that plays without loop will be stored in `assets/audio/bgm` and sounds that repeat using AudioStreamPlayer(2D) will be stored in `assets/audio/se`.
 
-#### The `assets/graphics` directory
+#### `assets/graphics`
 
 Directory containing all images that might be used to render anything on the game screen. Images are organised by category, e.g. the battle-related images goes into `assets/graphics/battle` with their own categories. (Battle is a pretty big gameplay element compared to all other gameplay element).
 
-#### The `assets/maps` directory
+#### `assets/maps`
 
 Directory containing all the Map scenes. Sub directory might be used for maps containing other maps (or other variations of the same map).
 
-#### The `assets/shaders` directory
+#### `assets/shaders`
 
 Directory containing all the shaders used to transform entities on the screen (e.g. creating a day/night tint effect).
 
-#### The `assets/templates` directory
+#### `assets/templates`
 
 Directory containing all the scenes that might be used in maps (e.g. map entities).
 
-#### The `assets/ui` directory
+#### `assets/ui`
 
 Directory containing all the scenes for UI.
