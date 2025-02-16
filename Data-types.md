@@ -1,6 +1,6 @@
 In Godotmon Project data types are composed of two categories:
 
-- **Persistent Data**: Any data type that is supposed to be stored in a tres file and not supposed to be mutated in runtime.
+- **Persistent Data**: Any data type that is supposed to be stored in a tres file and not supposed to be mutated in runtime. Most of the time, this data has class name ending with "Data".
 - **Dynamic Data**: Any data type that might use Persistent Data and will encounter several mutation in runtime. (Might also be in player's save file).
 
 Most of the data types can be discussed in the [related issue](https://github.com/Maruno17/godotmon-project/issues/4). If you want something fixed or add new stuff, don't hesitate to use this issue for that purpose.
@@ -27,7 +27,7 @@ Repository of elements. This repository is supposed to be the `.tres` file holdi
 
 > Note: Use of repository pattern won't always happen. It's convenient to do it for the Element data type but will be annoying for Attacks and Monsters.
 
-### Species
+### MonsterData
 
 Generic information about a potential Monster. Should be used by both Encyclopaedia and Monster.
 
@@ -37,14 +37,14 @@ Generic information about a potential Monster. Should be used by both Encyclopae
 | specie | StringName | Specie of the monster (allowing to group each forms together)
 | elements | Array[StringName] | List of element of the monster
 | base_stats | Stats | All the base statistics of the monster (scaled by level)
-| stat_rewards | StatRewards | All the points distributed to statistics of the Monster that defeated a monster of that species
-| experience_reward | int | Experience reward given (adjusted for the level diff) when a monster of that species gets defeated
+| stat_rewards | StatRewards | All the statistic points distributed when defeated
+| experience_reward | int | Experience reward given (adjusted for the level diff) when defeated
 | evolutions | Array[Evolution] | All the evolutions a monster can have based on internal conditions to be met
 | grow_rate | GrowRate | Type of grow rate (experience -> level)
 | breeding | Breeding | All the breeding related data (groups, hatch steps, female rate, baby when breeding)
 | skills | SkillDistribution | All the possible skills the monster can have (based on some conditions)
 | learnable_attacks | LearnableAttack | All the attacks the monster can learn while growing or for other reasons
-| resource | SpeciesResources | All the resource used to represent the monster in various situation (battler, cry, etc...)
+| resource | MonsterResources | All the resource used to represent the monster in various situation (battler, cry, etc...)
 | weight | float | Weight of the monster (TBD: can it be a stat?)
 | height | float | Height of the monster (TBD: can it be a stat?)
 
@@ -73,20 +73,20 @@ All the stats point that can ba added to stats when defeating a monster
 | Field | Type | Description |
 |:-----|:------|:-----------|
 | hp | int | Base health point
-| physical_attack | int | Attack points added when defeating this species
-| physical_defence | int | Defence points added when defeating this species
-| special_attack | int | Attack points added when defeating this species
-| special_defence | int | Defence points added when defeating this species
-| speed | int | Speed points added when defeating this species
-| loyalty | int | Loyalty added when defeating this species
+| physical_attack | int | Attack points added when defeating this monster
+| physical_defence | int | Defence points added when defeating this monster
+| special_attack | int | Attack points added when defeating this monster
+| special_defence | int | Defence points added when defeating this monster
+| speed | int | Speed points added when defeating this monster
+| loyalty | int | Loyalty added when defeating this monster
 
 #### Evolution
 
-Condition that makes the Monster evolve into another Monster Species
+Condition that makes the Monster evolve into another Monster
 
 | Field | Type | Description |
 |:-----|:------|:-----------|
-| evolve_to | StringName | ID of the species the Monster would evolve to if conditions are met
+| evolve_to | StringName | ID of the MonsterData the Monster would evolve to if conditions are met
 | conditions | Array[EvolutionCondition] | List of condition for the Monster to be able to evolve
 
 ##### EvolutionCondition
@@ -170,9 +170,9 @@ Data entity describing an Attack that can be learnt by other mechanism (using an
 |:-----|:------|:-----------|
 | learnable_attack | StringName | ID of the attack to learn
 
-#### SpeciesResources
+#### MonsterResources
 
-All the resource tied to a Species so it can be shown properly anywhere needed.
+All the resource tied to a Monster so it can be shown properly anywhere needed.
 
 | Field | Type | Description |
 |:-----|:------|:-----------|
@@ -182,7 +182,7 @@ All the resource tied to a Species so it can be shown properly anywhere needed.
 | cry | String | Path to the sound effect for the cry of the Monster
 | conditional_resources | Dictionary | Record of special resource that might be checked under certain condition (eg. female sprite).
 
-### Skill
+### SkillData
 
 Data entity describing a (passive or active) Skill
 
@@ -192,7 +192,7 @@ Data entity describing a (passive or active) Skill
 | effect_class | StringName | Class of the the effect to use (in battle or overworld)
 | effect_data | Dictionary | Data of the effect (so the class can work properly)
 
-### Attack
+### AttackData
 
 Data entity describing an Attack a Monster can use
 
@@ -260,7 +260,7 @@ Data entity describing a single wild encounter (one Monster that can be encounte
 | max_level | int | maximum level this encountered monster can have
 | setup | Array[WildEncounterSetup] | All the extra information to generate the monster (eg. shiny attribute, attacks etc...)
 
-### Encyclopaedia
+### EncyclopaediaData
 
 Describe the content of an Encyclopaedia a Player could have.
 
