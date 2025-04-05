@@ -209,7 +209,7 @@ Data entity describing an Attack a Monster can use
 
 #### AttackTarget
 
-Enum describing which target a move can reach: `SELF`, `ONE_ADJACENT`, `EVERYONE_ASIDE_SELF`, `EVERYONE`, `ENEMY_BANK`, `ALLY_BANK_ASIDE_SELF`, `ALLY_BANK`, `RANDOM_ADJACENT`, `RANDOM_ASIDE_SELF`
+Enum describing which target a move can reach: `SELF`, `ONE_ADJACENT`, `EVERYONE_ASIDE_SELF`, `EVERYONE`, `ENEMY_SIDE`, `ALLY_SIDE_ASIDE_SELF`, `ALLY_SIDE`, `RANDOM_ADJACENT`, `RANDOM_ASIDE_SELF`
 
 ### TamerClass
 
