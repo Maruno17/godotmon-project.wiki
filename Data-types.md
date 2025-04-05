@@ -110,7 +110,7 @@ Specific evolution condition expecting the monster to be a minimum level in orde
 
 #### GrowRate
 
-Enum describing all the possible grow rates: `Fast`,  `Normal`,  `Slow`,  `Parabolic`,  `Erratic`,  `Fluctuating`
+Enum describing all the possible grow rates: `FAST`,  `NORMAL`,  `SLOW`,  `PARABOLIC`,  `ERRATIC`,  `FLUCTUATING`
 
 #### Breeding 
 
@@ -209,7 +209,7 @@ Data entity describing an Attack a Monster can use
 
 #### AttackTarget
 
-Enum describing which target a move can reach: `Self`, `OneAdjacent`, `EveryoneAsideSelf`, `Everyone`, `EnemyBank`, `AllyBankAsideSelf`, `AllyBank`, `RandomAdjacent`, `RandomAsideSelf`
+Enum describing which target a move can reach: `SELF`, `ONE_ADJACENT`, `EVERYONE_ASIDE_SELF`, `EVERYONE`, `ENEMY_BANK`, `ALLY_BANK_ASIDE_SELF`, `ALLY_BANK`, `RANDOM_ADJACENT`, `RANDOM_ASIDE_SELF`
 
 ### TamerClass
 
