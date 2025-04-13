@@ -68,15 +68,15 @@ All of the stats a monster can have.
 
 #### StatRewards
 
-All the stats point that can ba added to stats when defeating a monster
+All of the stat points that can be added to stats when defeating a monster
 
 | Field | Type | Description |
 |:-----|:------|:-----------|
-| hp | int | Base health point
-| physical_attack | int | Attack points added when defeating this monster
-| physical_defence | int | Defence points added when defeating this monster
-| special_attack | int | Attack points added when defeating this monster
-| special_defence | int | Defence points added when defeating this monster
+| hp | int | Health points added when defeating this monster
+| physical_attack | int | Physical Attack points added when defeating this monster
+| physical_defence | int | Physical Defence points added when defeating this monster
+| special_attack | int | Special Attack points added when defeating this monster
+| special_defence | int | Special Defence points added when defeating this monster
 | speed | int | Speed points added when defeating this monster
 | loyalty | int | Loyalty added when defeating this monster
 
