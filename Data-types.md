@@ -52,15 +52,15 @@ Generic information about a potential Monster. Should be used by both Encyclopae
 
 #### Stats
 
-All the stats a monster can have.
+All of the stats a monster can have.
 
 | Field | Type | Description |
 |:-----|:------|:-----------|
 | hp | int | Base health point
-| physical_attack | int | Attack stat used when Monster use physical Attack
-| physical_defence | int | Defence stat used when a Monster is strike with a physical Attack
-| special_attack | int | Attack stat used when Monster use special Attack
-| special_defence | int | Defence stat used when a Monster is strike with a special Attack
+| physical_attack | int | Attack stat used when Monster uses a physical Attack
+| physical_defence | int | Defence stat used when a Monster is struck with a physical Attack
+| special_attack | int | Attack stat used when Monster uses a special Attack
+| special_defence | int | Defence stat used when a Monster is struck with a special Attack
 | speed | int | Speed stat used when processing action order
 | loyalty | int | Loyalty of the Monster when caught
 | accuracy | int | TBD: Initial accuracy when starting a battle
