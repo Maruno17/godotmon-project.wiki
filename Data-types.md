@@ -34,7 +34,7 @@ Generic information about a potential Monster. Should be used by both Encyclopae
 | Field | Type | Description |
 |:-----|:------|:-----------|
 | id | StringName | ID of the monster. For form support, you should write things like `SLIME_DEFAULT` or `SLIME_FIRE`
-| specie | StringName | Specie of the monster (allowing to group each forms together)
+| species | StringName | Species of the monster (allowing to group each forms together)
 | elements | Array[StringName] | List of element of the monster
 | base_stats | Stats | All the base statistics of the monster (scaled by level)
 | stat_rewards | StatRewards | All the statistic points distributed when defeated
