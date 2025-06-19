@@ -95,7 +95,7 @@ Generic evolution condition that is always true
 
 | Field | Type | Description |
 |:-----|:------|:-----------|
-| relation_with_previous | 'AND' | 'OR' | Type of relation of the condition with the previous one (OR = ignore previous if previous failed, AND = check next if previous failed)
+| relation_with_previous | 'AND', 'OR' | Type of relation of the condition with the previous one (OR = ignore previous if previous failed, AND = check next if previous failed)
 
 ##### EvolutionMinLevelCondition extends EvolutionCondition
 
@@ -103,7 +103,7 @@ Specific evolution condition expecting the monster to be a minimum level in orde
 
 | Field | Type | Description |
 |:-----|:------|:-----------|
-| relation_with_previous | 'AND' | 'OR' | Type of relation of the condition with the previous one 
+| relation_with_previous | 'AND', 'OR' | Type of relation of the condition with the previous one 
 | min_level | int | Level required to be able to evolve
 
 > Note: other condition can be expressed similarly
@@ -237,13 +237,13 @@ Data entity describing a group of wild Monsters that can be encountered in the o
 
 | Field | Type | Description |
 |:-----|:------|:-----------|
-| relation_with_previous | 'AND' | 'OR' | Type of relation of the condition with the previous one (OR = ignore previous if previous failed, AND = check next if previous failed)
+| relation_with_previous | 'AND', 'OR' | Type of relation of the condition with the previous one (OR = ignore previous if previous failed, AND = check next if previous failed)
 
 #### EncounterTileTagCondition
 
 | Field | Type | Description |
 |:-----|:------|:-----------|
-| relation_with_previous | 'AND' | 'OR' | Type of relation of the condition with the previous one
+| relation_with_previous | 'AND', 'OR' | Type of relation of the condition with the previous one
 | tile_tag | String | Value to match with the tile tag the player currently is on
 
 > Note: Other conditions can be expressed similarly
