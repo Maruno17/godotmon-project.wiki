@@ -87,26 +87,37 @@ Condition that makes the Monster evolve into another Monster
 | Field | Type | Description |
 |:-----|:------|:-----------|
 | evolve_to | StringName | ID of the MonsterData the Monster would evolve to if conditions are met
-| conditions | Array[EvolutionCondition] | List of condition for the Monster to be able to evolve
+| condition | EvolutionCondition | Condition to verify when an evolution trigger is met
 
 ##### EvolutionCondition
 
-Generic evolution condition that is always true
+> This part describe the 1st alternative: **Hook functions** that all are called whenever necessary
 
-| Field | Type | Description |
-|:-----|:------|:-----------|
-| relation_with_previous | 'AND', 'OR' | Type of relation of the condition with the previous one (OR = ignore previous if previous failed, AND = check next if previous failed)
+Generic evolution condition that is always true on `evaluate_battle_end` and always false otherwise.
+
+> [!NOTE]  
+> EvolutionCondition must implement a `evaluate_<trigger>(monster, <trigger_context>)` function that would verify if the evolution can happen.
+
+List of evaluation methods:
+- `evaluate_battle_end(monster, battle_context)`
+- `evaluate_trade(monster, monster_that_was_traded)`
+- `evaluate_apply_item(monster, item_id)`
+- `evaluate_level_up_in_daycare(monster)`
+
+> This part describe the 2nd alternative: **singular function** that is called with the necessary context whenever necessary
+
+Evaluation method:
+- `evaluate(monster, context)`
+
+This method is responsible of checking the context variable to assess the evolution trigger (eg. `context is BattleEndContext`, `context is ApplyItemContext` etc...)
 
 ##### EvolutionMinLevelCondition extends EvolutionCondition
 
-Specific evolution condition expecting the monster to be a minimum level in order to be valid.
+Evolution that returns `true` on `evaluate_battle_end` if `battle_context.monster_that_leveled_up` contains monster and `monster.level` is greater or equal to the min_level attribute of the condition.
 
 | Field | Type | Description |
 |:-----|:------|:-----------|
-| relation_with_previous | 'AND', 'OR' | Type of relation of the condition with the previous one 
-| min_level | int | Level required to be able to evolve
-
-> Note: other condition can be expressed similarly
+| min_level | Int | Level when the monster can evolve
 
 #### GrowRate
 
