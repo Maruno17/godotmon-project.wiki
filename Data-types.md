@@ -123,6 +123,10 @@ Evolution that returns `true` on `evaluate_battle_end` if `battle_context.monste
 
 Enum describing all the possible grow rates: `FAST`,  `NORMAL`,  `SLOW`,  `PARABOLIC`,  `ERRATIC`,  `FLUCTUATING`
 
+#### BreedingGroup
+
+Enum describing all the possible breeding groups: `UNBREADABLE`, `GOOLIKE`, `MUSHROOMLIKE`, `FISHLIKE`, `BIRDLIKE`, `SNAKELIKE`, `LIZARDLIKE`, 'HORSELIKE`, `DOGLIKE`, `CATLIKE`, `PRIMATELIKE`, `GHOSTLIKE`, `UNDEADLIKE`, `MECHALIKE`, `SPIDERLIKE`, `FLYLIKE`, `WORMLIKE`, `COLEOPTERALIKE`, ...
+
 #### Breeding 
 
 All the breeding related information (including naturally generating Monster in the overworld)
