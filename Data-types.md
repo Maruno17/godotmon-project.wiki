@@ -125,7 +125,7 @@ Enum describing all the possible grow rates: `FAST`,  `NORMAL`,  `SLOW`,  `PARAB
 
 #### BreedingGroup
 
-Enum describing all the possible breeding groups: `UNBREADABLE`, `GOOLIKE`, `MUSHROOMLIKE`, `FISHLIKE`, `BIRDLIKE`, `SNAKELIKE`, `LIZARDLIKE`, 'HORSELIKE`, `DOGLIKE`, `CATLIKE`, `PRIMATELIKE`, `GHOSTLIKE`, `UNDEADLIKE`, `MECHALIKE`, `SPIDERLIKE`, `FLYLIKE`, `WORMLIKE`, `COLEOPTERALIKE`, ...
+Enum describing all the possible breeding groups: `UNBREADABLE`, `GOOLIKE`, `MUSHROOMLIKE`, `FISHLIKE`, `BIRDLIKE`, `SNAKELIKE`, `LIZARDLIKE`, `HORSELIKE`, `DOGLIKE`, `CATLIKE`, `PRIMATELIKE`, `GHOSTLIKE`, `UNDEADLIKE`, `MECHALIKE`, `SPIDERLIKE`, `FLYLIKE`, `WORMLIKE`, `COLEOPTERALIKE`, ...
 
 #### Breeding 
 
